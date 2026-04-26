@@ -1,0 +1,5 @@
+[server]
+enableArrowTruncation = false
+
+[dataFrameSerialization]
+# Use legacy (non-Arrow) serialization to avoid pyarrow DLL requirement
